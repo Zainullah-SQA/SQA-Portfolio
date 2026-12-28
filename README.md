@@ -1,6 +1,6 @@
 # Zainullah Khan | SQA Portfolio
 
-**SQA Engineer | QA Engineer | SDET**
+**SQA Engineer 
 
 Hyderabad, Sindh, Pakistan
 

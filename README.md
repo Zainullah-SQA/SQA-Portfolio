@@ -68,6 +68,6 @@ Software Engineering graduate from SZABIST (CGPA: 3.4/4.0) with hands-on experie
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/zainullah-khan0
+- LinkedIn: [https://www.linkedin.com/in/zainullah-khan0](https://www.linkedin.com/in/zainullah-khan-0b69371a0?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - GitHub: https://github.com/Zainullah-SQA
 - Email: ullahr474@gmail.com
